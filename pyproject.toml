@@ -1,0 +1,20 @@
+[project]
+name = "ankl"
+version = "0.1.0"
+description = "Collection of static and non static analyzers"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+ankl = "ankl:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+only-include = ["ankl.py"]
